@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Орал-Стом - медицинский центр в Уральске</title>
+<meta name="description" content="Многопрофильный медицинский центр Орал-Стом: стоматология, детские врачи, УЗИ и анализы. ул. Курмангазы, 59. Запись через WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f4f7f7;--surface:#ffffff;--line:#dde5e5;--text:#122224;--muted:#526466;
+  --accent:#0e7a6f;--accent-ink:#ffffff;--soft:#e2f1ef;--r:12px;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0d1617;--surface:#142123;--line:#24383a;--text:#e9f1f0;--muted:#9fb3b2;
+  --accent:#3fb8a8;--accent-ink:#04201c;--soft:#173331;
+}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--text);font-family:"Golos Text",system-ui,sans-serif;font-size:17px;line-height:1.6}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-weight:700;letter-spacing:-.02em;line-height:1.12}
+
+.demo{font-size:13px;color:var(--muted);text-align:center;padding:8px 16px;background:var(--surface);border-bottom:1px solid var(--line)}
+.demo b{color:var(--text)}
+header{background:var(--surface);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+header .wrap{height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px}
+.mark{width:34px;height:34px;border-radius:9px;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;font-size:17px;font-weight:700}
+nav{display:flex;gap:28px;font-size:15px;color:var(--muted);font-weight:500}
+nav a:hover{color:var(--text)}
+.tel{font-weight:600;font-size:16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--accent);color:var(--accent-ink);font:inherit;font-weight:600;font-size:16px;padding:15px 26px;border-radius:var(--r);border:0;cursor:pointer;white-space:nowrap;transition:filter .2s,transform .2s}
+.btn:hover{filter:brightness(1.07)}
+.btn:active{transform:scale(.98)}
+.btn.line{background:transparent;color:var(--accent);box-shadow:inset 0 0 0 1.5px var(--accent)}
+.btn svg{width:18px;height:18px;flex:none}
+
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;padding:56px 0 64px}
+.hero h1{font-size:clamp(36px,4.6vw,58px)}
+.hero p{font-size:19px;color:var(--muted);max-width:36ch;margin:20px 0 32px}
+.hero .row{display:flex;gap:12px;flex-wrap:wrap}
+.hero-img{border-radius:var(--r);overflow:hidden;aspect-ratio:4/3;background:var(--soft)}
+.hero-img img{width:100%;height:100%;object-fit:cover}
+
+.trust{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.trust div{background:var(--surface);padding:24px 26px}
+.trust strong{display:block;font-size:24px;letter-spacing:-.02em}
+.trust span{font-size:14px;color:var(--muted)}
+
+section{padding:88px 0}
+.head{max-width:620px;margin-bottom:36px}
+.head h2{font-size:clamp(30px,3.4vw,42px)}
+.head p{color:var(--muted);margin-top:12px}
+
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
+.tab{font:inherit;font-weight:600;font-size:15px;padding:11px 20px;border-radius:999px;border:1.5px solid var(--line);background:var(--surface);color:var(--text);cursor:pointer}
+.tab[aria-selected="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.tab:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.panel{display:none;grid-template-columns:repeat(2,1fr);gap:14px}
+.panel.on{display:grid}
+.svc{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:22px 24px;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.svc h3{font-size:18px;font-weight:600;letter-spacing:-.01em}
+.svc p{font-size:14px;color:var(--muted)}
+.svc a{font-size:14px;font-weight:600;color:var(--accent);white-space:nowrap}
+
+.docs{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.doc-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:20px}
+.doc{border-radius:var(--r);padding:28px;background:var(--bg)}
+.doc:first-child{background:var(--accent);color:var(--accent-ink)}
+.doc .ini{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:19px;background:var(--soft);color:var(--accent);margin-bottom:18px}
+.doc:first-child .ini{background:rgba(255,255,255,.18);color:var(--accent-ink)}
+.doc h3{font-size:20px}
+.doc .role{font-size:15px;opacity:.8;margin-top:2px}
+.doc blockquote{margin-top:18px;font-size:16px;line-height:1.5}
+.doc cite{display:block;font-style:normal;font-size:13px;margin-top:10px;opacity:.75}
+
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:36px}
+.box h2{font-size:clamp(26px,3vw,36px);margin-bottom:10px}
+.box>p{color:var(--muted);margin-bottom:26px}
+form{display:grid;gap:18px}
+.field{display:grid;gap:8px}
+label{font-size:14px;font-weight:600}
+input,select{width:100%;font:inherit;font-size:16px;color:var(--text);background:var(--bg);border:1.5px solid var(--line);border-radius:10px;padding:14px 16px}
+input::placeholder{color:#6e8082}
+input:focus,select:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:transparent}
+.err{display:none;color:#b42318;font-size:14px}
+@media (prefers-color-scheme:dark){.err{color:#ff9c8f}}
+.field.bad .err{display:block}
+.field.bad input{border-color:#b42318}
+.hours{display:grid;gap:0;margin:8px 0 24px}
+.hours div{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--line);font-size:16px}
+.hours div:last-child{border-bottom:0}
+.hours span:last-child{font-weight:600}
+.addr{display:grid;gap:14px}
+.addr dt{font-size:14px;color:var(--muted)}
+.addr dd{font-size:17px;font-weight:500}
+
+footer{padding:32px 0;font-size:14px;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.warn{font-weight:600;color:var(--text)}
+
+@media (max-width:960px){
+  nav{display:none}
+  .hero,.contact{grid-template-columns:1fr}
+  .hero{gap:32px;padding:32px 0 48px}
+  .trust{grid-template-columns:repeat(2,1fr)}
+  .doc-grid{grid-template-columns:1fr}
+  section{padding:68px 0}
+}
+@media (max-width:600px){
+  .wrap{padding:0 16px}
+  .tel{display:none}
+  .panel{grid-template-columns:1fr}
+  .box{padding:26px}
+  .svc{flex-direction:column;align-items:flex-start;gap:6px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="demo">Демо-концепт сайта для <b>Орал-Стом</b>. Это не официальный сайт, данные взяты из 2ГИС.</div>
+
+<header><div class="wrap">
+  <a class="brand" href="#"><span class="mark">О</span>Орал-Стом</a>
+  <nav><a href="#services">Направления</a><a href="#doctors">Врачи</a><a href="#contact">Контакты</a></nav>
+  <a class="tel" href="tel:+77112515186">+7 7112 51 51 86</a>
+</div></header>
+
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Стоматология и врачи для всей семьи</h1>
+      <p>Многопрофильный медицинский центр на Курмангазы, 59. Взрослый и детский приём, УЗИ и анализы в одном месте.</p>
+      <div class="row">
+        <a class="btn" href="#contact">Записаться на приём</a>
+        <a class="btn line" href="#services">Направления</a>
+      </div>
+    </div>
+    <div class="hero-img"><img src="https://i8.photo.2gis.com/photo-gallery/9f69978a-3e96-4749-82b3-2710f5a7c525_1920x.jpg" alt="Ресепшен медицинского центра Орал-Стом" fetchpriority="high"></div>
+  </div>
+
+  <div class="trust">
+    <div><strong>5.0</strong><span>рейтинг в 2ГИС</span></div>
+    <div><strong>453</strong><span>отзыва пациентов</span></div>
+    <div><strong>2025, 2026</strong><span>«Лучший медцентр», 2GIS Awards</span></div>
+    <div><strong>Kaspi QR</strong><span>карта, банк, наличные</span></div>
+  </div>
+</div>
+
+<section id="services"><div class="wrap">
+  <div class="head"><h2>Направления</h2><p>Выберите раздел. Запись на любого специалиста через WhatsApp или по телефону.</p></div>
+  <div class="tabs" role="tablist">
+    <button class="tab" role="tab" aria-selected="true" data-t="dent">Стоматология</button>
+    <button class="tab" role="tab" aria-selected="false" data-t="kids">Детям</button>
+    <button class="tab" role="tab" aria-selected="false" data-t="adult">Взрослым</button>
+    <button class="tab" role="tab" aria-selected="false" data-t="diag">Диагностика</button>
+  </div>
+  <div class="panel on" id="dent" role="tabpanel">
+    <div class="svc"><div><h3>Лечение зубов</h3><p>Терапевт-стоматолог, пломбы, каналы</p></div><a href="#contact" data-s="Лечение зубов">Записаться</a></div>
+    <div class="svc"><div><h3>Имплантация</h3><p>Хирург-имплантолог, установка имплантов</p></div><a href="#contact" data-s="Имплантация">Записаться</a></div>
+    <div class="svc"><div><h3>Протезирование</h3><p>Ортопед, коронки и протезы</p></div><a href="#contact" data-s="Протезирование">Записаться</a></div>
+    <div class="svc"><div><h3>Удаление зубов</h3><p>Включая зубы мудрости</p></div><a href="#contact" data-s="Удаление зубов">Записаться</a></div>
+    <div class="svc"><div><h3>Ортодонтия</h3><p>Исправление прикуса</p></div><a href="#contact" data-s="Ортодонтия">Записаться</a></div>
+    <div class="svc"><div><h3>Пародонтология</h3><p>Лечение дёсен</p></div><a href="#contact" data-s="Пародонтология">Записаться</a></div>
+  </div>
+  <div class="panel" id="kids" role="tabpanel">
+    <div class="svc"><div><h3>Педиатр</h3><p>Осмотр, консультация, справки</p></div><a href="#contact" data-s="Педиатр">Записаться</a></div>
+    <div class="svc"><div><h3>Детский ЛОР</h3><p>Ухо, горло, нос</p></div><a href="#contact" data-s="Детский ЛОР">Записаться</a></div>
+    <div class="svc"><div><h3>Детский невролог</h3><p>Консультация и наблюдение</p></div><a href="#contact" data-s="Детский невролог">Записаться</a></div>
+    <div class="svc"><div><h3>Детский офтальмолог</h3><p>Проверка зрения</p></div><a href="#contact" data-s="Детский офтальмолог">Записаться</a></div>
+    <div class="svc"><div><h3>Детский дерматолог</h3><p>Кожа, аллергия</p></div><a href="#contact" data-s="Детский дерматолог">Записаться</a></div>
+    <div class="svc"><div><h3>Гастроэнтеролог, эндокринолог</h3><p>Детский приём</p></div><a href="#contact" data-s="Детский гастроэнтеролог/эндокринолог">Записаться</a></div>
+  </div>
+  <div class="panel" id="adult" role="tabpanel">
+    <div class="svc"><div><h3>Терапевт</h3><p>Первичный приём</p></div><a href="#contact" data-s="Терапевт">Записаться</a></div>
+    <div class="svc"><div><h3>Кардиолог</h3><p>Сердце и давление</p></div><a href="#contact" data-s="Кардиолог">Записаться</a></div>
+    <div class="svc"><div><h3>Гинеколог</h3><p>Осмотр и анализы</p></div><a href="#contact" data-s="Гинеколог">Записаться</a></div>
+    <div class="svc"><div><h3>ЛОР, невролог</h3><p>Взрослый приём</p></div><a href="#contact" data-s="ЛОР/невролог">Записаться</a></div>
+    <div class="svc"><div><h3>Хирург, уролог</h3><p>Консультации, удаление новообразований</p></div><a href="#contact" data-s="Хирург/уролог">Записаться</a></div>
+    <div class="svc"><div><h3>Дневной стационар</h3><p>Капельницы и уколы</p></div><a href="#contact" data-s="Дневной стационар">Записаться</a></div>
+  </div>
+  <div class="panel" id="diag" role="tabpanel">
+    <div class="svc"><div><h3>УЗИ</h3><p>Взрослым и детям</p></div><a href="#contact" data-s="УЗИ">Записаться</a></div>
+    <div class="svc"><div><h3>Анализы</h3><p>Кровь, гинекологические, детские</p></div><a href="#contact" data-s="Анализы">Записаться</a></div>
+    <div class="svc"><div><h3>Анализ клеща</h3><p>Проверка на инфекции</p></div><a href="#contact" data-s="Анализ клеща">Записаться</a></div>
+    <div class="svc"><div><h3>Снимок зуба</h3><p>Прицельный рентген</p></div><a href="#contact" data-s="Снимок зуба">Записаться</a></div>
+  </div>
+</div></section>
+
+<section id="doctors" class="docs"><div class="wrap">
+  <div class="head"><h2>Врачи, которых благодарят пациенты</h2><p>Имена из отзывов в 2ГИС. В готовом сайте здесь будут фото и стаж каждого врача.</p></div>
+  <div class="doc-grid">
+    <div class="doc"><div class="ini">ЕМ</div><h3>Ершат Миржанович</h3><p class="role">Хирург-имплантолог</p><blockquote>«Удалили непригодные зубы и установили 4 импланта, операция прошла успешно и безболезненно.»</blockquote><cite>Руслан Сапаров, 2ГИС</cite></div>
+    <div class="doc"><div class="ini">РР</div><h3>Руслан Ришадович</h3><p class="role">Стоматолог-ортопед</p><blockquote>«Өте әдемі коронка салып берді.»</blockquote><cite>Жасұлан Омарғалиев, 2ГИС</cite></div>
+    <div class="doc"><div class="ini">ТТ</div><h3>Темірлан Талғатович</h3><p class="role">Стоматолог-терапевт</p><blockquote>«Тісімді сапалы емдеп берді.»</blockquote><cite>Жасұлан Омарғалиев, 2ГИС</cite></div>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap contact">
+  <div class="box">
+    <h2>Запись на приём</h2>
+    <p>Заявка откроется в WhatsApp. Администратор подберёт время и подтвердит.</p>
+    <form id="f" novalidate>
+      <div class="field"><label for="n">Имя пациента</label><input id="n" autocomplete="name" placeholder="Например, Айгуль Сериккызы"><span class="err">Укажите имя пациента</span></div>
+      <div class="field"><label for="s">Направление</label><select id="s"></select></div>
+      <div class="field"><label for="d">Удобный день</label><input id="d" placeholder="Например, вторник утром"></div>
+      <button class="btn" type="submit"><svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M187.58 144.84l-32-16a8 8 0 0 0-8 .5l-14.69 9.8a40.55 40.55 0 0 1-16-16l9.8-14.69a8 8 0 0 0 .5-8l-16-32A8 8 0 0 0 104 64a40 40 0 0 0-40 40 88.1 88.1 0 0 0 88 88 40 40 0 0 0 40-40 8 8 0 0 0-4.42-7.16zM152 176a72.08 72.08 0 0 1-72-72 24 24 0 0 1 19.29-23.54l11.48 23L101 118a8 8 0 0 0-.73 7.51 56.47 56.47 0 0 0 30.15 30.15A8 8 0 0 0 138 155l14.61-9.74 23 11.48A24 24 0 0 1 152 176zM128 24a104 104 0 0 0-91.82 152.88l-11.35 34.05a16 16 0 0 0 20.24 20.24l34.05-11.35A104 104 0 1 0 128 24zm0 192a87.87 87.87 0 0 1-44.06-11.81 8 8 0 0 0-4-1.08 7.85 7.85 0 0 0-2.53.42L40 216l12.47-37.4a8 8 0 0 0-.66-6.54A88 88 0 1 1 128 216z"/></svg>Записаться в WhatsApp</button>
+    </form>
+  </div>
+  <div class="box">
+    <h2>Часы работы</h2>
+    <div class="hours">
+      <div><span>Понедельник - пятница</span><span>08:00-18:00</span></div>
+      <div><span>Перерыв</span><span>13:00-14:00</span></div>
+      <div><span>Суббота</span><span>09:00-15:00</span></div>
+      <div><span>Воскресенье</span><span>выходной</span></div>
+    </div>
+    <dl class="addr">
+      <div><dt>Адрес</dt><dd>ул. Курмангазы, 59, Уральск</dd></div>
+      <div><dt>Телефоны</dt><dd><a href="tel:+77112515186">+7 7112 51 51 86</a>, <a href="https://wa.me/77010675656" target="_blank" rel="noopener">WhatsApp +7 701 067 56 56</a></dd></div>
+      <div><dt>Instagram</dt><dd><a href="https://instagram.com/oral_stom" target="_blank" rel="noopener">@oral_stom</a></dd></div>
+    </dl>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap"><span>Орал-Стом, многопрофильный медицинский центр. Уральск</span><span class="warn">Имеются противопоказания. Необходима консультация специалиста.</span></div></footer>
+
+<script>
+const tabs=[...document.querySelectorAll('.tab')];
+tabs.forEach(t=>t.addEventListener('click',()=>{tabs.forEach(x=>x.setAttribute('aria-selected',x===t));document.querySelectorAll('.panel').forEach(p=>p.classList.toggle('on',p.id===t.dataset.t))}));
+const sel=document.getElementById('s');
+[...document.querySelectorAll('[data-s]')].forEach(a=>{sel.add(new Option(a.dataset.s));a.addEventListener('click',()=>{sel.value=a.dataset.s})});
+document.getElementById('f').addEventListener('submit',e=>{
+  e.preventDefault();
+  const n=document.getElementById('n'),fld=n.closest('.field');
+  if(!n.value.trim()){fld.classList.add('bad');n.focus();return}
+  fld.classList.remove('bad');
+  const msg=`Здравствуйте! Хочу записаться на приём.\nПациент: ${n.value.trim()}\nНаправление: ${sel.value}\nУдобно: ${document.getElementById('d').value.trim()||'любое время'}`;
+  window.open('https://wa.me/77010675656?text='+encodeURIComponent(msg),'_blank','noopener');
+});
+</script>
+</body>
+</html>
